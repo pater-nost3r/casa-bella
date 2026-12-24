@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Casa Bella — Italian restaurant and café</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Handmade tagliatelle, wood-fired pizza and a table that stays yours all evening. See the menu and reserve at Casa Bella.">
+<meta name="theme-color" content="#2F3A1F">
+<link rel="preload" href="fonts/chonburi-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232F3A1F' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%23F5ECD8' stroke-width='2' d='M4 7h11M4 12h11M4 17h11M4 22h11M4 27h11M17 7h11M17 12h11M17 17h11M17 22h11M17 27h11'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#philosophy">Skip to content</a>
+
+<div class="shutters" aria-hidden="true">
+  <div class="leaf leaf-l"><i></i><i></i></div>
+  <div class="leaf leaf-r"><i></i><i></i></div>
+</div>
+
+<header class="bar" data-tone="light">
+  <a class="bar-logo" href="#top">Casa Bella</a>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="#philosophy">Kitchen</a>
+    <a href="#menu">Menu</a>
+    <a href="#evening">Evening</a>
+    <a href="#story">Our story</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="bar-book" href="#reserve">Reserve</a>
+  <button class="bar-toggle" type="button" aria-expanded="false" aria-controls="drawer">Menu</button>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="Mobile">
+    <a href="#philosophy">Kitchen</a>
+    <a href="#menu">Menu</a>
+    <a href="#evening">Evening</a>
+    <a href="#story">Our story</a>
+    <a href="#reserve">Reserve a table</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</div>
+
+<main>
+  <section class="hero" id="top" data-tone="light">
+    <div class="hero-film">
+      <video class="film" muted loop playsinline preload="none" poster="img/kitchen.jpg" data-wide="video/kitchen.mp4" aria-hidden="true" tabindex="-1"></video>
+    </div>
+    <p class="sign" data-fit="1" aria-label="Casa Bella"><span aria-hidden="true">CASA BELLA</span></p>
+    <div class="hero-copy">
+      <h1>A Taste of Italy, Wherever You Are.</h1>
+      <p>Flour, eggs, a slow fire and a table that stays yours all evening. Benvenuti a casa.</p>
+      <div class="ctas">
+        <a class="btn btn-solid" href="#menu" data-mag><span>Explore Our Menu</span></a>
+        <a class="btn" href="#reserve" data-mag><span>Reserve a Table</span></a>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <span class="scroll-cue" aria-hidden="true"><i></i>Scroll</span>
+      <button class="film-toggle" type="button" aria-pressed="false">Pause film</button>
+    </div>
+  </section>
+
+  <section class="phil" id="philosophy" data-tone="dark">
+    <img class="phil-plate" src="img/tagliatelle.webp" width="960" height="960" alt="Tagliatelle al ragù, seen from above" fetchpriority="high">
+    <h2 class="phil-title" data-split>We cook as if someone is on their way home.</h2>
+
+    <figure class="phil-a" data-reveal="up"><img data-par src="img/hands-900.webp" srcset="img/hands-900.webp 720w,img/hands-1600.webp 1280w" sizes="(max-width:800px) 78vw,40vw" width="1280" height="1920" loading="lazy" alt="Hands working flour and egg into dough on a wooden board"></figure>
+    <div class="phil-text">
+      <p class="lead">The dough is made every morning at seven, by hand, on a poplar board older than most of the staff.</p>
+      <p>Italian cooking is mostly restraint. Three or four things on the plate, each one good enough to eat alone, and the patience to leave them be. We buy from people we can telephone, we change the menu when the market does, and we salt the water properly.</p>
+    </div>
+    <figure class="phil-b" data-reveal="left"><img data-par src="img/larder-900.webp" srcset="img/larder-900.webp 720w,img/larder-1600.webp 1280w" sizes="(max-width:800px) 60vw,26vw" width="1280" height="1923" loading="lazy" alt="Tomatoes, garlic, parsley and Parmigiano around a bowl of spaghetti"></figure>
+
+    <div class="larder">
+      <img class="larder-olive" src="img/olive.webp" width="1024" height="1024" loading="lazy" alt="">
+      <h3>What is in the larder</h3>
+      <dl>
+        <div><dt>Flour</dt><dd>Altamura, Puglia</dd><dd>Durum wheat, stone-milled in small lots</dd></div>
+        <div><dt>Tomatoes</dt><dd>Agro Sarnese, Campania</dd><dd>Picked in August, jarred the same week</dd></div>
+        <div><dt>Saffron</dt><dd>Navelli, Abruzzo</dd><dd>Gathered by hand in October, before sunrise</dd></div>
+        <div><dt>Olive oil</dt><dd>Cilento, Campania</dd><dd>Pressed in November, poured all year</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="menu" id="menu" data-tone="dark">
+    <div class="menu-stage">
+      <h2 class="menu-title">Signature menu</h2>
+      <ol class="dishes"></ol>
+      <div class="menu-index" role="group" aria-label="Choose a dish"></div>
+    </div>
+  </section>
+
+  <section class="eve" id="evening" data-tone="light">
+    <div class="eve-stage">
+      <h2 class="eve-title">An evening at Casa Bella</h2>
+      <article class="scene is-on">
+        <div class="scene-pic"><video class="film" muted loop playsinline preload="none" poster="img/kitchen.jpg" data-wide="video/kitchen.mp4" aria-hidden="true" tabindex="-1"></video></div>
+        <div class="scene-cap"><time>18:00</time><h3>The kitchen warms up.</h3><p>The kitchen opens onto the room, so you hear dinner before you see it.</p></div>
+      </article>
+      <article class="scene cap-r">
+        <div class="scene-pic"><img src="img/glasses-1600.webp" srcset="img/glasses-900.webp 900w,img/glasses-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="Glasses of red and white wine on a long wooden table in the last daylight"></div>
+        <div class="scene-cap"><time>19:30</time><h3>The first table sits down.</h3><p>Something cold is poured while you decide. Take as long as you like.</p></div>
+      </article>
+      <article class="scene cap-t">
+        <div class="scene-pic"><img src="img/larder-1600.webp" srcset="img/larder-900.webp 720w,img/larder-1600.webp 1280w" sizes="100vw" width="1280" height="1923" loading="lazy" alt="Spaghetti al ragù on a dark wooden table with tomatoes and garlic"></div>
+        <div class="scene-cap"><time>21:00</time><h3>The big plates come out.</h3><p>Ragù that started before lunch, and bread for whatever is left on the plate.</p></div>
+      </article>
+      <article class="scene">
+        <div class="scene-pic"><img src="img/candles-1600.webp" srcset="img/candles-900.webp 900w,img/candles-1600.webp 1600w" sizes="100vw" width="1600" height="1066" loading="lazy" alt="A long table laid with white plates, bottles and lit candles"></div>
+        <div class="scene-cap"><time>23:00</time><h3>The candles burn low.</h3><p>The kitchen is closing. The table is yours until you stand up.</p></div>
+      </article>
+      <div class="eve-clock" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="story" id="story" data-tone="dark">
+    <h2 class="story-title" data-split>It began with four tables on a terrace.</h2>
+    <article class="chap chap-1">
+      <figure data-reveal="up"><img data-par src="img/terrace-1600.webp" srcset="img/terrace-900.webp 900w,img/terrace-1600.webp 1600w" sizes="(max-width:800px) 100vw,66vw" width="1600" height="1067" loading="lazy" alt="A stone terrace with laid tables, clipped trees and an Italian flag, mountains behind"></figure>
+      <div><h3>1962</h3><p>Isabella Conti, Bella to everyone, sets four tables on her terrace by the lake. There is no sign on the door. Guests ask the way to <i lang="it">casa di Bella</i>, and the name stays.</p></div>
+    </article>
+    <article class="chap chap-2">
+      <figure data-reveal="left"><img data-par src="img/flour-900.webp" srcset="img/flour-900.webp 720w,img/flour-1600.webp 1280w" sizes="(max-width:800px) 78vw,33vw" width="1280" height="1986" loading="lazy" alt="Floured hands clapping above a disc of dough, in black and white"></figure>
+      <div><h3>1984</h3><p>Her daughter Lucia takes over the dough. The recipe lives on the back of a ferry ticket. We have never needed a second copy.</p></div>
+    </article>
+    <article class="chap chap-3">
+      <figure data-reveal="up"><img data-par src="img/oven-900.webp" srcset="img/oven-900.webp 720w,img/oven-1600.webp 1280w" sizes="(max-width:800px) 78vw,40vw" width="1280" height="1600" loading="lazy" alt="A Margherita pizza sliding out of a wood-fired oven"></figure>
+      <div><h3>1997</h3><p>The wood oven is lit. It has gone out twice since then, both times for a wedding in the family.</p></div>
+    </article>
+    <article class="chap chap-4">
+      <figure data-reveal="right"><img data-par src="img/hills-900.webp" srcset="img/hills-900.webp 720w,img/hills-1600.webp 1280w" sizes="(max-width:800px) 78vw,33vw" width="1280" height="1920" loading="lazy" alt="Vineyards and hills at sunset"></figure>
+      <div><h3>Today</h3><p>Bella’s grandchildren carry the house beyond the lake. The menu travels light, and the pasta board came as hand luggage.</p></div>
+    </article>
+  </section>
+
+  <section class="res" id="reserve" data-tone="light">
+    <div class="res-side">
+      <h2 data-split>Shall we lay the table?</h2>
+      <div class="table" aria-hidden="true"><div class="cloth"></div><div class="candle"><i></i></div><div class="seats"></div></div>
+      <p class="res-sum" aria-live="polite"></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <fieldset class="f-guests">
+        <legend>Guests</legend>
+        <div class="stepper">
+          <button type="button" id="less" aria-label="One guest fewer">−</button>
+          <output id="guests">2</output>
+          <button type="button" id="more" aria-label="One guest more">+</button>
+          <span class="hint" id="guest-hint">Up to ten at one table</span>
+        </div>
+      </fieldset>
+      <fieldset class="f-date" id="f-date">
+        <legend>Date</legend>
+        <div class="cal">
+          <div class="cal-head"><button type="button" id="prev" aria-label="Previous month">‹</button><strong id="month" aria-live="polite"></strong><button type="button" id="next" aria-label="Next month">›</button></div>
+          <div class="cal-week" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+          <div class="cal-days" id="days"></div>
+        </div>
+        <p class="err" id="e-date" role="alert"></p>
+      </fieldset>
+      <fieldset class="f-time" id="f-time">
+        <legend>Time</legend>
+        <div class="times" id="times"></div>
+        <p class="err" id="e-time" role="alert"></p>
+      </fieldset>
+      <div class="f-row">
+        <p class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="e-name"><span class="err" id="e-name" role="alert"></span></p>
+        <p class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="e-email"><span class="err" id="e-email" role="alert"></span></p>
+        <p class="field field-w"><label for="note">Allergies or a special occasion (optional)</label><input id="note" name="note" maxlength="200"></p>
+      </div>
+      <div class="f-send"><button class="btn btn-solid" type="submit" data-mag><span>Reserve a Table</span></button><p class="hint">Preview site: requests are checked here but not sent to a restaurant.</p></div>
+    </form>
+    <div class="done" id="done" tabindex="-1" hidden>
+      <h3></h3><p></p>
+      <button class="btn" type="button" id="again"><span>Change the booking</span></button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="visit" data-tone="light">
+  <div class="foot-grid">
+    <div><h2>Find the house</h2><address>Via dell’Ulivo 12<br>00000 Your City</address><p><a href="tel:+390000000000">+39 000 000 0000</a><br><a href="mailto:ciao@casabella.example">ciao@casabella.example</a></p></div>
+    <div><h2>Opening hours</h2><dl class="hours"><div><dt>Monday</dt><dd>Closed</dd></div><div><dt>Tuesday to Thursday</dt><dd><span>12:00–15:00</span>, <span>18:00–23:00</span></dd></div><div><dt>Friday and Saturday</dt><dd>12:00–00:00</dd></div><div><dt>Sunday</dt><dd>12:00–22:00</dd></div></dl></div>
+    <nav aria-label="Footer"><h2>The rest</h2><a href="#philosophy">Kitchen</a><a href="#menu">Menu</a><a href="#evening">Evening</a><a href="#story">Our story</a><a href="#reserve">Reserve</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+  </div>
+  <img class="foot-olive" src="img/olive.webp" width="1024" height="1024" loading="lazy" alt="">
+  <p class="sign" data-fit="1" aria-hidden="true"><span>CASA BELLA</span></p>
+  <p class="foot-end"><span>© 2026 Casa Bella</span><a href="#top">Back to the door</a></p>
+</footer>
+
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="js/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/reserve.js" defer></script>
+</body>
+</html>
