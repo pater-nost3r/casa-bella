@@ -9,7 +9,16 @@
 <link rel="preload" href="fonts/chonburi-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232F3A1F' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%23F5ECD8' stroke-width='2' d='M4 7h11M4 12h11M4 17h11M4 22h11M4 27h11M17 7h11M17 12h11M17 17h11M17 22h11M17 27h11'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Casa Bella — Italian restaurant and café">
+<meta property="og:description" content="Handmade tagliatelle, wood-fired pizza and a table that stays yours all evening. A portfolio concept.">
+<script>
+/* The shutters open only when the scripts run. If one fails or takes over 6 s, show a plain page instead. */
+(r => {
+  const plain = () => { if (!r.classList.contains('ready')) { r.classList.remove('js'); r.classList.add('plain'); } };
+  r.classList.add('js'); document.addEventListener('DOMContentLoaded', () => { plain(); if (!r.classList.contains('form-ready')) r.classList.add('form-failed'); }); setTimeout(plain, 6000);
+})(document.documentElement);
+</script>
 </head>
 <body>
 <a class="skip" href="#philosophy">Skip to content</a>
@@ -48,7 +57,7 @@
     <div class="hero-film">
       <video class="film" muted loop playsinline preload="none" poster="img/kitchen.jpg" data-wide="video/kitchen.mp4" aria-hidden="true" tabindex="-1"></video>
     </div>
-    <p class="sign" data-fit="1" aria-label="Casa Bella"><span aria-hidden="true">CASA BELLA</span></p>
+    <p class="sign" data-fit="1" role="img" aria-label="Casa Bella"><span aria-hidden="true">CASA BELLA</span></p>
     <div class="hero-copy">
       <h1>A Taste of Italy, Wherever You Are.</h1>
       <p>Flour, eggs, a slow fire and a table that stays yours all evening. Benvenuti a casa.</p>
@@ -143,6 +152,7 @@
       <div class="table" aria-hidden="true"><div class="cloth"></div><div class="candle"><i></i></div><div class="seats"></div></div>
       <p class="res-sum" aria-live="polite"></p>
     </div>
+    <p class="form-fail">The booking form did not load. <a href="">Reload the page</a> to try again.</p>
     <form class="form" id="form" novalidate>
       <fieldset class="f-guests">
         <legend>Guests</legend>
@@ -172,7 +182,7 @@
         <p class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="e-email"><span class="err" id="e-email" role="alert"></span></p>
         <p class="field field-w"><label for="note">Allergies or a special occasion (optional)</label><input id="note" name="note" maxlength="200"></p>
       </div>
-      <div class="f-send"><button class="btn btn-solid" type="submit" data-mag><span>Reserve a Table</span></button><p class="hint">Preview site: requests are checked here but not sent to a restaurant.</p></div>
+      <div class="f-send"><button class="btn btn-solid" type="submit" data-mag disabled><span>Reserve a Table</span></button><p class="hint">Preview site: requests are checked here but not sent to a restaurant.</p></div>
     </form>
     <div class="done" id="done" tabindex="-1" hidden>
       <h3></h3><p></p>
@@ -183,9 +193,9 @@
 
 <footer class="foot" id="visit" data-tone="light">
   <div class="foot-grid">
-    <div><h2>Find the house</h2><address>Via dell’Ulivo 12<br>00000 Your City</address><p><a href="tel:+390000000000">+39 000 000 0000</a><br><a href="mailto:ciao@casabella.example">ciao@casabella.example</a></p></div>
+    <div><h2>Find the house</h2><address>Via dell’Ulivo 12, by the lake</address><p class="foot-note">Casa Bella is a portfolio concept. The restaurant and its address are made up.</p></div>
     <div><h2>Opening hours</h2><dl class="hours"><div><dt>Monday</dt><dd>Closed</dd></div><div><dt>Tuesday to Thursday</dt><dd><span>12:00–15:00</span>, <span>18:00–23:00</span></dd></div><div><dt>Friday and Saturday</dt><dd>12:00–00:00</dd></div><div><dt>Sunday</dt><dd>12:00–22:00</dd></div></dl></div>
-    <nav aria-label="Footer"><h2>The rest</h2><a href="#philosophy">Kitchen</a><a href="#menu">Menu</a><a href="#evening">Evening</a><a href="#story">Our story</a><a href="#reserve">Reserve</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+    <nav aria-label="Footer"><h2>The rest</h2><a href="#philosophy">Kitchen</a><a href="#menu">Menu</a><a href="#evening">Evening</a><a href="#story">Our story</a><a href="#reserve">Reserve</a></nav>
   </div>
   <img class="foot-olive" src="img/olive.webp" width="1024" height="1024" loading="lazy" alt="">
   <p class="sign" data-fit="1" aria-hidden="true"><span>CASA BELLA</span></p>

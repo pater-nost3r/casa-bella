@@ -1,6 +1,6 @@
 /* Casa Bella: reservation form */
 (() => {
-const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = id => document.getElementById(id), G = window.gsap, calm = !G || matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PLATES = ['tagliatelle', 'burrata', 'pizza', 'risotto', 'tiramisu', 'espresso'];
 const HOURS = { // 0 = Sunday. Must match the opening hours in the footer.
   0: ['12:30', '13:30', '14:30', '18:00', '19:00', '20:00'], 1: [],
@@ -26,7 +26,8 @@ function table() {
     const a = -Math.PI / 2 + i / n * 2 * Math.PI + (n === 2 ? Math.PI / 2 : 0), T = seats.parentNode.clientWidth / 100;
     im.style.width = size + '%'; im.style.height = 'auto';
     const to = { xPercent: -50, yPercent: -50, x: Math.cos(a) * rad * T, y: Math.sin(a) * rad * T, rotation: a * 57.3 + 90, scale: 1, autoAlpha: 1 };
-    if (calm) gsap.set(im, to);
+    if (!G) im.style.transform = `translate(-50%,-50%) translate(${to.x}px,${to.y}px) rotate(${to.rotation}deg)`;
+    else if (calm) gsap.set(im, to);
     else if (im._new) { gsap.fromTo(im, { ...to, x: to.x * 2.6, y: to.y * 2.6, rotation: to.rotation + 200, autoAlpha: 0 }, { ...to, duration: .9, ease: 'power3.out' }); im._new = false; }
     else gsap.to(im, { ...to, duration: .8, ease: 'power3.out', overwrite: true });
   });
@@ -84,12 +85,14 @@ function booked() {
   $('form').hidden = true; f.hidden = false; document.querySelector('.res').classList.add('is-booked'); f.focus({ preventScroll: true });
   const y = document.querySelector('.res').getBoundingClientRect().top; if (y < -innerHeight * .3 || innerWidth <= 800) f.scrollIntoView({ block: 'center' });
   if (!calm) { gsap.from(f.children, { y: 34, autoAlpha: 0, duration: .9, stagger: .1, ease: 'power3.out' }); gsap.to(seats.children, { rotation: '+=360', duration: 1.6, ease: 'power3.inOut' }); }
-  ScrollTrigger.refresh();
+  window.ScrollTrigger?.refresh();
 }
-$('again').onclick = () => { st.sent = false; $('done').hidden = true; $('form').hidden = false; document.querySelector('.res').classList.remove('is-booked'); ScrollTrigger.refresh(); $('more').focus(); };
+$('again').onclick = () => { st.sent = false; $('done').hidden = true; $('form').hidden = false; document.querySelector('.res').classList.remove('is-booked'); window.ScrollTrigger?.refresh(); $('more').focus(); };
 
 function draw() { guests(); calendar(); times(); summary(); }
 draw(); addEventListener('resize', table);
+/* the button is off in the HTML, so without this script nobody's name ends up in the address bar */
+document.querySelector('#form [type=submit]').disabled = false; document.documentElement.classList.add('form-ready');
 /* keep what was typed when a new version of the page loads */
 const hot = window.claude?.hot, F = ['name', 'email', 'note'];
 hot?.snapshot?.(() => ({ ...st, fields: F.map(k => $(k).value) }));

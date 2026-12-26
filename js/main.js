@@ -1,7 +1,9 @@
 /* Casa Bella: motion and navigation */
 (() => {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+// no motion if asked for, if smooth scroll is missing, or if the plain page is already on screen
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || !window.Lenis || root.classList.contains('plain');
 const small = matchMedia('(max-width: 800px)');
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
@@ -194,4 +196,5 @@ else {
   });
 }
 tone();
+root.classList.remove('plain'); root.classList.add('ready');
 })();

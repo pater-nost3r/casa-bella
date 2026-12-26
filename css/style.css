@@ -94,7 +94,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .larder dl>div{display:grid;grid-template-columns:1.1fr 1.4fr 2fr;gap:4px 20px;padding:16px 0;border-top:1px solid #2a1a1330;align-items:baseline}
 .larder dt{font:400 22px/1.2 var(--display)}
 .larder dd+dd{color:#5a463a}
-.larder-olive{position:absolute;width:clamp(200px,24vw,430px);height:auto;right:1vw;top:clamp(-430px,-25vw,-260px);pointer-events:none}
+.larder-olive{position:absolute;width:clamp(150px,18vw,320px);height:auto;right:1vw;top:clamp(-335px,-18.5vw,-155px);pointer-events:none}
 
 /* Menu */
 .menu{position:relative;height:640vh;background:var(--ochre)}
@@ -110,13 +110,13 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .dish-info h3{font-size:clamp(24px,2.1vw,36px);margin-bottom:12px}
 .dish-price{position:absolute;right:var(--g);bottom:clamp(142px,17vh,170px);text-align:right;font:400 clamp(44px,5vw,84px)/.9 var(--display)}
 .menu-index{position:absolute;left:var(--g);right:var(--g);bottom:clamp(18px,3.4vh,34px);display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.4vw,24px);z-index:4}
-.menu-index button{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 0 6px;line-height:1.25;font-size:15px;position:relative;opacity:.72;transition:opacity .3s}
+.menu-index button{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 0 6px;line-height:1.25;font-size:15px;position:relative}
 .menu-index button::before,.menu-index button::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:currentColor;opacity:.4}
 .menu-index button::after{height:3px;top:-1px;opacity:1;transform:scaleX(0);transform-origin:0 0;transition:transform .7s var(--ease)}
-.menu-index button[aria-current=true]{opacity:1}.menu-index button[aria-current=true]::after{transform:none}
+.menu-index button[aria-current=true]::after{transform:none}
 .menu-index img{width:46px;height:46px;flex:none;transition:transform .8s var(--ease)}
 .menu-index small{display:block;font-size:14px}
-@media(hover:hover){.menu-index button:hover{opacity:1}.menu-index button:hover img{transform:rotate(120deg) scale(1.16)}}
+@media(hover:hover){.menu-index button:hover img{transform:rotate(120deg) scale(1.16)}}
 
 /* Evening */
 .eve{height:520vh;background:var(--coffee);color:var(--ivory);position:relative}
@@ -136,7 +136,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .scene-cap p{max-width:38ch;font-size:clamp(17px,1.25vw,20px)}
 .cap-r .scene-cap{left:auto;right:calc(var(--g) + 30px);width:min(480px,36vw)}
 .cap-r .scene-pic img{width:122%;max-width:none;margin-left:-22%}
-.cap-r .scene-pic::after{background:linear-gradient(270deg,#150c08e0,#150c0890 34%,#150c0800 62%),linear-gradient(#150c08a6,#150c0800 30%)}
+.cap-r .scene-pic::after{background:linear-gradient(270deg,#150c08f0,#150c08d0 40%,#150c0800 68%),linear-gradient(#150c08d9,#150c08a6 16%,#150c0800 36%)}
 .cap-t .scene-cap{bottom:auto;top:32%}
 .eve-clock{position:absolute;z-index:8;right:var(--g);top:26%;bottom:26%;width:1px;background:#ffffff45}.eve-clock i{position:absolute;inset:0;background:var(--saffron);transform:scaleY(0);transform-origin:0 0}
 
@@ -193,6 +193,7 @@ button:disabled{opacity:.34;cursor:not-allowed}
 .foot{position:relative;background:var(--olive-d);color:var(--ivory);padding:clamp(80px,9vw,150px) var(--g) 26px;overflow:hidden}
 .foot-grid{display:grid;grid-template-columns:4fr 5fr 2fr;gap:44px;position:relative;z-index:1}
 .foot h2{font-size:26px;margin-bottom:20px}.foot address{font-style:normal;margin-bottom:18px}
+.foot-note{max-width:34ch}
 .hours{max-width:440px}.hours div{display:flex;justify-content:space-between;gap:20px;padding:7px 0}.hours dd{text-align:right}.hours span{white-space:nowrap}
 .foot nav{display:grid;justify-items:start;align-content:start}.foot nav a{padding:5px 0}
 .foot .sign{margin-top:clamp(90px,16vw,280px);color:var(--ivory);position:relative}
@@ -228,7 +229,26 @@ button:disabled{opacity:.34;cursor:not-allowed}
   .foot-grid{grid-template-columns:1fr}.foot-olive{right:-8vw;bottom:100px;width:70vw}.foot .sign{margin-top:46vw}
   .hours div{gap:12px}
 }
+@media(max-width:1100px) and (min-width:801px){.larder dl>div{grid-template-columns:118px 1fr 1.4fr;gap:4px 14px}.larder-olive{right:-5vw}}
 @media(max-width:1200px) and (min-width:801px){.menu-index button{font-size:14px;gap:8px}.menu-index img{width:36px;height:36px}}
 @media(max-width:800px) and (max-height:720px){.hero-copy>p{display:none}.ctas{margin-top:20px}.dish-plate{width:min(66vw,35vh);top:43%}.dish-info{bottom:98px}.dish-price{bottom:98px}}
 @media(max-width:374px){.btn{padding:14px 9px;font-size:15px}.ctas{gap:8px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.js .shutters{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .shutters{display:none}}
+
+/* Plain page: a script did not load, so nothing is pinned or hidden */
+.plain .bar{position:absolute}.plain .bar-toggle,.plain .film-toggle,.plain .scroll-cue,.plain .menu-index,.plain .dish-word,.plain .eve-clock{display:none}
+.plain .menu,.plain .eve,.plain .menu-stage,.plain .eve-stage{height:auto;min-height:0}
+.plain .menu-stage,.plain .eve-stage{position:relative}
+.plain .menu:has(.dishes:empty){display:none}
+.plain .menu-stage{padding:var(--pad) var(--g)}
+.plain .menu-title{position:static;font-size:clamp(34px,4.1vw,68px);margin-bottom:40px}
+.plain .dishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:56px 32px}
+.plain .dish{position:static;visibility:visible}
+.plain .dish-plate,.plain .dish-info,.plain .dish-price{position:static;transform:none;width:auto;text-align:left}
+.plain .dish-plate{max-width:280px;margin-bottom:20px}.plain .dish-price{margin-top:12px;font-size:32px}
+.plain .scene{position:relative;height:80vh;height:80svh}
+.plain .scene+.scene .scene-pic{-webkit-mask-image:none;mask-image:none}
+.plain .scene-cap{opacity:1;visibility:visible;transform:none}
+.form-fail{display:none;font-size:20px;align-self:start}
+.form-failed .form-fail{display:block}.form-failed .form{display:none}
+@media(max-width:800px){.plain .sign{font-size:12.4vw}}
